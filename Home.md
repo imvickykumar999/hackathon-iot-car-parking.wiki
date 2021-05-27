@@ -2,7 +2,7 @@
 
 ## There is a lot to do here...
 
-**...for example, **
+### ...for example,
 
 * Read News, 
 * Text to QRCode, 
